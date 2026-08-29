@@ -1,0 +1,16 @@
+# Failed/experimental attempts - not part of the published project
+fail/
+
+# Python virtual environment
+venv/
+
+# Raw dataset (downloaded automatically via kagglehub inside the notebook)
+job_salary_prediction_dataset.csv
+
+# Personal Turkish study notes/checklist - not part of the published project
+regression_pipeline.md
+
+# Jupyter / Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
